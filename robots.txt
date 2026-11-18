@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://malhidevin-lang.github.io/origon-shop/sitemap.xml

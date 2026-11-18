@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#2b2620;background:#faf7f1;line-height:1.65}
+header.site{background:#1e3a2f;color:#f5efe4;padding:1.1rem 1rem}
+header.site a{color:#f5efe4;text-decoration:none}
+header.site .wrap,main,footer .wrap{max-width:720px;margin:0 auto;padding:0 1rem}
+header.site h1{font-size:1.35rem;margin:0}
+header.site p{margin:.2rem 0 0;font-size:.95rem;color:#cfe0d4}
+nav.crumbs{font-size:.9rem;margin:1rem 0 0}
+nav.crumbs a{color:#1e3a2f}
+main{padding:1.5rem 1rem 3rem}
+h1{font-size:1.7rem;line-height:1.25;margin:.2rem 0 .8rem;color:#1e3a2f}
+h2{font-size:1.25rem;color:#1e3a2f;margin:1.8rem 0 .5rem;border-bottom:2px solid #d8c690;padding-bottom:.3rem}
+h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+p{margin:.5rem 0}
+ul,ol{margin:.5rem 0 .8rem 1.3rem;padding:0}
+li{margin:.3rem 0}
+a{color:#1e5a58}
+.lede{font-size:1.1rem}
+table{border-collapse:collapse;width:100%;margin:.8rem 0}
+th,td{border:1px solid #d8c690;padding:.45rem .6rem;text-align:left;font-size:.95rem}
+th{background:#f0e8d5}
+.note{background:#f0e8d5;border-left:4px solid #b98a2f;padding:.7rem 1rem;margin:1rem 0;font-size:.95rem}
+.product{border:1px solid #d8c690;background:#fff;padding:1rem;margin:1.2rem 0;display:flex;gap:1rem;align-items:flex-start}
+.product img{width:120px;height:auto;flex:none}
+.product h3{margin-top:0}
+.product .price{font-weight:bold}
+.product .cta{display:inline-block;margin-top:.5rem;background:#1e3a2f;color:#fff;padding:.45rem .9rem;text-decoration:none;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem;margin:1rem 0}
+.card{border:1px solid #d8c690;background:#fff;padding:.8rem}
+.card img{width:100%;height:auto;display:block}
+.card h3{font-size:1rem;margin:.6rem 0 .2rem}
+.card p{font-size:.9rem;margin:.2rem 0}
+footer{background:#1e3a2f;color:#cfe0d4;padding:1.5rem 0;font-size:.9rem}
+footer a{color:#f5efe4}
+@media(max-width:560px){.product{flex-direction:column}.product img{width:160px}}
